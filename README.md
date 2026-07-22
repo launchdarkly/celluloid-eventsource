@@ -1,6 +1,10 @@
+# [DEPRECATED]
+
+This repository is deprecated and no longer maintained. LaunchDarkly's SSE client is now [ld-eventsource](https://github.com/launchdarkly/ruby-eventsource). This repository remains only to support legacy references.
+
 # Celluloid::Eventsource
 
-[![Gem Version](https://badge.fury.io/rb/celluloid-eventsource.png)](http://badge.fury.io/rb/ld-celluloid-eventsource) [![CircleCI](https://circleci.com/gh/launchdarkly/celluloid-eventsource/tree/master.svg?style=svg)](https://circleci.com/gh/launchdarkly/celluloid-eventsource/tree/master)
+[![Gem Version](https://badge.fury.io/rb/celluloid-eventsource.png)](http://badge.fury.io/rb/ld-celluloid-eventsource)
 
 An EventSource client based off Celluloid::IO.
 
